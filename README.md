@@ -68,7 +68,7 @@ Before building the visuals in Power BI, a custom 3-page wireframe was developed
 The final report is split into three easy-to-read pages:
 
 ### Page 1: Hospital Visits Overview
-<img width="782" height="446" alt="Page 1" src="https://github.com/user-attachments/assets/4f5d8959-55cb-4dc3-9ca0-b774d850fdd4" />
+<img width="787" height="444" alt="Page 1" src="https://github.com/user-attachments/assets/74d6bdbd-5f19-426e-bc5e-50182d36de44" />
 
 This page shows how busy the hospital is.
 * **Total Visits:** There were 37,000 total visits made by 28,000 unique patients between 2011 and 2022.
