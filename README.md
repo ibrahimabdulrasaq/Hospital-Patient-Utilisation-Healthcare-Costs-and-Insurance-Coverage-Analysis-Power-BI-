@@ -71,7 +71,7 @@ The final report is split into three easy-to-read pages:
 <img width="787" height="444" alt="Page 1" src="https://github.com/user-attachments/assets/74d6bdbd-5f19-426e-bc5e-50182d36de44" />
 
 This page shows how busy the hospital is.
-* **Total Visits:** There were 37,000 total visits made by 28,000 unique patients between 2011 and 2022.
+* **Total Visits:** There were 37,000 total visits made by 974 unique patients between 2011 and 2022.
 * **Trends:** A chart shows how patient visits went up and down over the years, peaking around 2013.
 * **Visit Types:** Most visits are quick "walk-in" (ambulatory) visits, making up 48% of the total.
 * **Time Spent:** Patients who stay overnight (inpatient) are there for an average of 63 hours, while walk-in visits take less than 10 hours.
