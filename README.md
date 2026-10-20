@@ -7,7 +7,7 @@ This documentation covers the successful completion of the Excel exploratory dat
 
 ## Live Interactive Dashboard
 
-Interact with the dashboard [here]()
+Interact with the dashboard [here](<iframe title="Hospital Patient Utilisation, Healthcare Costs and Insurance Coverage Analysis (Power BI)" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiODY4YmQ1MGItNmM2My00ZGJiLTlmNDgtMWM2NWMzNTYzODBlIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&pageName=e731d262cbe042a02ade" frameborder="0" allowFullScreen="true"></iframe>)
 
 ## 2. Tech Stack & Tools
 * **Excel:** Exploratory Data Analysis (EDA), initial data profiling, missing-value assessment, and data dictionary schema review.
